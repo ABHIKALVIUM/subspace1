@@ -145,8 +145,3 @@ The app will be running at `http://localhost:5173`.
 - [ ] Dark mode toggle
 
 ---
-
-## 🙋 Author
-
-**Abhishek Chaudhari**
-[LinkedIn](#) · [GitHub](#) · Kalvium × MUJ — Software Product Engineering (CGPA: 9.1)
